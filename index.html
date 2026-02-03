@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine? ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="bg-canvas-container"></div>
+    <div class="overlay"></div>
+    <main class="container">
+        <div id="question-card" class="card">
+            <div class="emoji-header">💝</div>
+            <h1 id="main-heading">Suhana, Will you be my Valentine?</h1>
+            <p id="sub-heading">I promise it'll be amazing!</p>
+            <div class="button-group">
+                <button id="yes-btn" class="btn btn-primary">Yes, I'd love to!</button>
+                <button id="no-btn" class="btn btn-secondary">No</button>
+            </div>
+        </div>
+
+        <div id="success-card" class="card hidden">
+            <div class="emoji-header">✨💖✨</div>
+            <h1>Yay! Best Day Ever, Suhana!</h1>
+            <p>I can't wait to spend it with you! 🥰</p>
+            <div class="celebration-visuals">
+                <canvas id="confetti-canvas"></canvas>
+                <div class="floating-hearts-container"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="credits">
+        Developed by Harshad only for Suhana ❤️
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
